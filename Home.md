@@ -24,7 +24,7 @@ Human voice range = 100Hz to 17000Hz.
 
 " it is the frequency range of human hearing, which is responsible for the perception of speech. It covers the frequencies from 300 to 3000 Hz. The range of frequencies in which the intelligibility and the recognition of the tuning characteristics are concerned"
 
- "intelligibility and the recognition"
+ "_**intelligibility and the recognition**_"
 
 
 You can generate gibberish...static...tones across that entire spectrum.
