@@ -1,0 +1,41 @@
+Welcome to the The-Privacy-Project wiki!
+
+The purpose of this project is to protect the privacy of citizens from 'hot mic' eavesdropping.
+This is to be accomplished by using hardware methods consisting of an electronic audio soundboard
+project and by applications for Cellular Phone, Tablet, Laptop and Desktop.
+
+[Source 1](https://en.wikipedia.org/wiki/Voice_frequency)
+[Source 2](http://www.seaindia.in/blog/human-voice-frequency-range/)
+---------------------------------------------------------------
+" Fundamentals and Harmonics of Human Voice Frequency Range
+A Female voice frequency range covers fairly upto 350 Hz to 17KHz.
+Its fundamental frequency is 350Hz to 3KHz and Harmonics is 3KHz to 17KHz.
+
+Male voice covers a Frequency range of 100Hz to 8KHz.
+The fundamental is 100Hz to 900Hz and Harmonics is 900Hz to 8KHz.
+
+Hearing Frequency Range
+Starting with the main frequency range, it is the frequency range of human hearing, which is responsible for the perception of speech. It covers the frequencies from 300 to 3000 Hz. The range of frequencies in which the intelligibility and the recognition of the tuning characteristics are concerned is between the above mentioned frequency. This frequency range is used for voice communication in telephony and is the range the human ear is the most sensitive."
+-----------------------------------------------------------------------
+So female ranges between 350Hz to 17KHz.
+Male ranges between 100Hz to 8KHz.
+The entire range would be around 100Hz to 17Khz (17KHz = 17000Hz).
+Human voice range = 100Hz to 17000Hz.
+
+You can generate gibberish...static...tones across that entire spectrum.
+Anything amplified would fall within that voice range.
+That means if the voice was being amplified so would the static etc.
+Now adding onto this multiple individual recordings being mixed together.
+The recordings can be randomly chosen then mixed together and overlaid with
+various tones, static, gibberish, sine, triangle, white noise etc.
+This makes it physically impossible to determine what is being currently said.
+[Video Example](https://youtu.be/JphNfaJ3ZfE)
+This was about 4 voice recordings generated using text to speech then all mixed together
+just as mentioned and overlaid. Instead of hearing the initial recording you may hear
+"are you the devil?"...."you have no volume!"
+
+The hardware method using the audio soundboard will have usb connectivity so the end user 
+can plug the device into any computer and update the recordings of themselves. It is to be
+incorporated into an electronic project box that is slimline and can be placed inside a cell
+phone carrying case. It will have a line out/headphone jack that can be plugged into a home
+stereo.
