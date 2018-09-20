@@ -48,3 +48,6 @@ phone carrying case. It will have volume control, an onboard speaker, a line out
 I'm looking for a more slimline enclosure design and could potentially use a rechargeable 
 AAA battery instead. The audio soundboard in this video is just an example. The video
 contains 3 sample files for filters.
+
+I Bradford Lamar Nelson designed this idea on 9/20/2018.
+This is an open source project. I will probably get a patent at a later time.
