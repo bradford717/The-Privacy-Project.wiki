@@ -52,3 +52,5 @@ contains 3 sample files for filters.
 I Bradford Lamar Nelson designed this idea on 9/20/2018.
 This is an open source project. I will probably get a patent at a later time.
 I'm dedicating this project to all crooked cops and Government officials.
+
+**Amendment I.** _Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the government for a redress of grievances._
