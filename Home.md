@@ -1,4 +1,4 @@
-Welcome to the The-Privacy-Project wiki!
+![](https://image.ibb.co/kHvgCK/Sith_Avatar.jpg) **Welcome to the The-Privacy-Project wiki!**
 
 The purpose of this project is to protect the privacy of citizens from 'hot mic' eavesdropping.
 This is to be accomplished by using hardware methods consisting of an electronic audio soundboard
