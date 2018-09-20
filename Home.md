@@ -51,3 +51,4 @@ contains 3 sample files for filters.
 
 I Bradford Lamar Nelson designed this idea on 9/20/2018.
 This is an open source project. I will probably get a patent at a later time.
+I'm dedicating this project to all crooked cops and Government officials.
