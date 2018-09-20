@@ -22,6 +22,11 @@ Male ranges between 100Hz to 8KHz.
 The entire range would be around 100Hz to 17Khz (17KHz = 17000Hz).
 Human voice range = 100Hz to 17000Hz.
 
+" it is the frequency range of human hearing, which is responsible for the perception of speech. It covers the frequencies from 300 to 3000 Hz. The range of frequencies in which the intelligibility and the recognition of the tuning characteristics are concerned"
+
+ "intelligibility and the recognition"
+
+
 You can generate gibberish...static...tones across that entire spectrum.
 Anything amplified would fall within that voice range.
 That means if the voice was being amplified so would the static etc.
