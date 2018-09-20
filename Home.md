@@ -44,3 +44,8 @@ can plug the device into any computer and update the recordings of themselves. I
 incorporated into an electronic project box that is slimline and can be placed inside a cell
 phone carrying case. It will have a line out/headphone jack that can be plugged into a home
 stereo.
+
+[Example](https://youtu.be/aYMDGggJivY)
+I'm looking for a more slimline enclosure design and could potentially use a rechargeable 
+AAA battery instead. The audio soundboard in this video is just an example. The video
+contains 3 sample files for filters.
