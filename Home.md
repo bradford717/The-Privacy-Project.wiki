@@ -57,6 +57,9 @@ I'm dedicating this project to all crooked cops and Government officials.
 
 _You hear that?_
 
+
+***
+
 One method of accomplishing this (the cheapy method)
 
 ![](https://preview.ibb.co/f1KUHK/1.jpg)
@@ -72,3 +75,5 @@ enclosure or project box.
 An example of this might be using 4-6 of these chips for voice recordings then using 4 or more
 of the same chips pre-programmed with various tones, static, gibberish, sine wav, triangle wav, square wav,
 white noise, pink noise etc then looping the playback of all chips bridged to the pcb with onboard speaker.
+
+***
