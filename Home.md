@@ -56,3 +56,19 @@ I'm dedicating this project to all crooked cops and Government officials.
 **Amendment I.** _Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the government for a redress of grievances._
 
 _You hear that?_
+
+One method of accomplishing this (the cheapy method)
+
+![](https://preview.ibb.co/f1KUHK/1.jpg)
+
+Is using multiple recording/playback chips that were designed more for greeting cards.
+The contact points for the speaker could be bridged for a pcb that has both an onboard
+speaker and line out / headphone jack. The microphone contact points could be bridged as
+well. Each chip would have to have a separate push button for recording added to the project
+enclosure or project box.
+
+![](https://image.ibb.co/gSezjz/51l_HVzhu2j_L.jpg)
+
+An example of this might be using 4-6 of these chips for voice recordings then using 4 or more
+of the same chips pre-programmed with various tones, static, gibberish, sine wav, triangle wav, square wav,
+white noise, pink noise etc then looping the playback of all chips to the pcb with onboard speaker.
