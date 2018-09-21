@@ -63,7 +63,7 @@ One method of accomplishing this (the cheapy method)
 
 Is using multiple recording/playback chips that were designed more for greeting cards.
 The contact points for the speaker could be bridged for a pcb that has both an onboard
-speaker and line out / headphone jack. The microphone contact points could be bridged as
+speaker and line out / headphone jack and volume control. The microphone contact points could be bridged as
 well. Each chip would have to have a separate push button for recording added to the project
 enclosure or project box.
 
