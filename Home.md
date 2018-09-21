@@ -3,6 +3,7 @@
 The purpose of this project is to protect the privacy of citizens from 'hot mic' eavesdropping.
 This is to be accomplished by using hardware methods consisting of an electronic audio soundboard
 project and by applications for Cellular Phone, Tablet, Laptop and Desktop.
+(Audio Forensics Reverse Engineered)
 
 [Source 1](https://en.wikipedia.org/wiki/Voice_frequency)
 [Source 2](http://www.seaindia.in/blog/human-voice-frequency-range/)
