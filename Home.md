@@ -81,3 +81,5 @@ white noise, pink noise etc then looping the playback of all chips bridged to th
 *Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings.
 
 ***
+To any **Targeted Individuals**, It may make a difference if they can hear you or not?
+_I'm not in the military but someone has to try to defend you._
