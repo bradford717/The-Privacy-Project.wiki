@@ -39,7 +39,7 @@ This makes it physically impossible to determine what is being currently said.
 [Video Example](https://youtu.be/JphNfaJ3ZfE)
 This was about 4 voice recordings generated using text to speech then all mixed together
 just as mentioned and overlaid. Instead of hearing the initial recording you may hear
-"are you the devil?"...."you have no volume!"  `whack whack`
+"are you the devil?"...."you have no volume!"...in the background "you have no right"  `whack whack`
 
 The hardware method using the audio soundboard will have usb connectivity so the end user 
 can plug the device into any computer and update the recordings of themselves. It is to be
