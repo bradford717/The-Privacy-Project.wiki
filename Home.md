@@ -76,4 +76,6 @@ An example of this might be using 4-6 of these chips for voice recordings then u
 of the same chips pre-programmed with various tones, static, gibberish, sine wav, triangle wav, square wav,
 white noise, pink noise etc then looping the playback of all chips bridged to the pcb with onboard speaker.
 
+*Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings.
+
 ***
