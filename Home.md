@@ -60,7 +60,7 @@ _You hear that?_
 
 ***
 
-One method of accomplishing this (the cheapy method)
+One method of accomplishing this (the cheapy method) Estimated Cost $50.00
 
 ![](https://preview.ibb.co/f1KUHK/1.jpg)
 
