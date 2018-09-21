@@ -71,4 +71,4 @@ enclosure or project box.
 
 An example of this might be using 4-6 of these chips for voice recordings then using 4 or more
 of the same chips pre-programmed with various tones, static, gibberish, sine wav, triangle wav, square wav,
-white noise, pink noise etc then looping the playback of all chips to the pcb with onboard speaker.
+white noise, pink noise etc then looping the playback of all chips bridged to the pcb with onboard speaker.
