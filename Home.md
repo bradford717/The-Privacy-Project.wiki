@@ -97,7 +97,7 @@ The More expensive alternative
 ![](https://preview.ibb.co/hvanXU/mp31.jpg)
 
 Using an MP3 Audio Soundboard for playback. You could use up to 10 of these but the ending project/ project box
-may be a larger size. This offers repeat mode but the flaw to that is that once the battery needs replacing any settings would be lost.
+may be a larger size. This offers repeat mode but the flaw to that is that once the battery needs replacing any settings would be lost. One benefit of using an MP3 board is that you could easily repeat a playlist of voice recordings on each of the 10 and randomize the playlist. This would make it more difficult to decipher.
 
 *Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings. Another thing to note is the audio sample rate of cellular phones.
 
