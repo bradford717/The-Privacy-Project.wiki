@@ -85,6 +85,7 @@ the end of the wire. Now you can quick disconnect each one. I recommend using a 
 on each chip from a line out. (if you have pc speakers that one of them has to plug into the other using a 3.5mm jack you could plug the audio cable into it.)
 
 ![](https://image.ibb.co/jXjvmp/51141810ce395f4d7e000007.jpg)
+
 Something like this and solder the JST header onto a seperate pcb. You could solder about 10 JST headers.
 This would be one method and notch into the enclosure or project box case so that you could simply plug the jst
 into the correct header and record each chip's audio file.
