@@ -90,7 +90,7 @@ Something like this and solder the JST header onto a seperate pcb. You could sol
 This would be one method and notch into the enclosure or project box case so that you could simply plug the jst
 into the correct header and record each chip's audio file.
 
-*Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings.
+*Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings. Another thing to note is the audio sample rate of cellular phones.
 
 ***
 To any **Targeted Individuals**, It may make a difference if they can hear you or not?
