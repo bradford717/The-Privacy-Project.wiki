@@ -78,6 +78,12 @@ An example of this might be using 4-6 of these chips for voice recordings then u
 of the same chips pre-programmed with various tones, static, gibberish, sine wav, triangle wav, square wav,
 white noise, pink noise etc then looping the playback of all chips bridged to the pcb with onboard speaker.
 
+Ok now we have about 10 chips ...how do I get the audio files on each individual one?
+The easiest method would be to solder jst connectors to each chip's microphone pads (male and female jst or
+micro jst connectors) then use a 3.5mm line out audio wire and clip the end off and solder a jst connector on
+the end of the wire. Now you can quick disconnect each one. I recommend using a low to medium volume when recording
+on each chip from a line out. (if you have pc speakers that one of them has to plug into the other using a 3.5mm jack you could plug the audio cable into it.)
+
 *Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings.
 
 ***
