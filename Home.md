@@ -90,6 +90,15 @@ Something like this and solder the JST header onto a seperate pcb. You could sol
 This would be one method and notch into the enclosure or project box case so that you could simply plug the jst
 into the correct header and record each chip's audio file.
 
+
+***
+
+The More expensive alternative
+![](https://preview.ibb.co/hvanXU/mp31.jpg)
+
+Using an MP3 Audio Soundboard for playback. You could use up to 10 of these but the ending project/ project box
+may be a larger size. This offer repeat mode but the flaw to that is that once the battery needs replacing any settings would be lost.
+
 *Eventually anyone might be able to de-cipher or de-code what is actually being said unless the user regularly updates their voice recordings. Another thing to note is the audio sample rate of cellular phones.
 
 ***
